@@ -22,3 +22,13 @@ Apply these micro-interactions and motion details where appropriate:
 18. **Scroll reveal stagger.** Items fade up one after another as they enter.
 19. **OTP auto-advance.** Each digit fills and focus hops to the next box.
 20. **Underline sweep.** The nav underline slides between tabs instead of blinking.
+21. **Dark-mode wipe.** The new theme spreads out from the toggle like ink.
+22. **Number odometer.** Each digit rolls into place, never just swaps.
+23. **Text decode.** Letters scramble, then resolve into the headline.
+24. **Drag lift.** The card lifts, its shadow grows, the list parts around it.
+25. **Avatar fan-out.** Stacked faces spread apart when you hover.
+26. **Toast stack.** Notifications compress into a pile, then expand.
+27. **Swipe actions.** The row slides and the actions stretch in behind it.
+28. **Checkmark draw.** The circle closes and the tick draws itself.
+29. **Carousel depth.** Side cards shrink and blur, the centre one stays sharp.
+30. **Delete collapse.** The row folds away and the list closes the gap.
