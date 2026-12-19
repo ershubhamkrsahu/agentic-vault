@@ -1,49 +1,27 @@
-# Agentic Vault
+# agentic-vault
 
-A centralized repository for storing, organizing, and syncing your agentic prompts, skills, rules, and workflows.
+Minimal collection of agentic skills and prompts.
 
 ## Structure
 
 ```
 agentic-vault/
-├── prompts/          # Reusable system prompts & task templates
-├── skills/           # Agent skills (each in its own folder with SKILL.md)
-├── rules/            # Global or project-specific AGENTS.md / rule snippets
-├── workflows/        # Multi-step agent workflows
-└── sync.sh           # Helper script to symlink skills into local agent configs
+└── polish/
+    ├── SKILL.md
+    └── prompt.md
 ```
 
-## Quick Start
+## Polish
 
-### 1. Add a Prompt
-Create a markdown file in `prompts/`, e.g. `prompts/code-review.md`.
-
-### 2. Add a Skill
-Create a folder in `skills/<skill-name>/SKILL.md` with frontmatter:
-```markdown
----
-name: my-skill
-description: When and how to use this skill.
----
-
-# Instructions
-...
-```
-
-### 3. Sync Skills Locally
-Run `./sync.sh` to symlink all skills from `skills/` into `~/.gemini/config/skills/` and `~/.agents/skills/`:
+### Install Skill
 
 ```bash
-./sync.sh
+mkdir -p ~/.gemini/config/skills/polish ~/.agents/skills/polish && \
+curl -sSL https://raw.githubusercontent.com/ershubhamkrsahu/agentic-vault/master/polish/SKILL.md -o ~/.gemini/config/skills/polish/SKILL.md && \
+cp ~/.gemini/config/skills/polish/SKILL.md ~/.agents/skills/polish/SKILL.md
 ```
 
-## Included Skills
-
-- **`polish`** (`skills/polish/`) — Design & UI polish skill (from [charles-polish](https://github.com/LemonFace0309/charles-skills/tree/main/skills/design/charles-polish)).
-
-## Included Prompts
-
-### Website Polish (`prompts/website-polish.md`)
+### Prompt (`polish/prompt.md`)
 
 > I don't want my vibe-coded website to look vibe-coded, so please,
 > 1. Use fewer alignment lines. "Off" is usually one stray line.
