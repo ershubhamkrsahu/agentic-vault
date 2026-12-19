@@ -24,3 +24,4 @@ bash <(curl -sSL https://raw.githubusercontent.com/ershubhamkrsahu/agentic-vault
 - **[architecure-diagram-skill](./architecure-diagram-skill/)** — Architecture diagram skill + prompt to inspect a full codebase and generate an accurate system architecture diagram.
 - **[polish](./polish/)** — Website and UI polish skill + 20-point prompt to make vibe-coded sites look intentional and refined.
 - **[ui-ux](./ui-ux/)** — UI/UX micro-interactions prompt (toggle squash, hold to confirm, magnetic button, tab pill glide, skeleton handoff, etc.).
+- **[unslop](./unslop/)** — Detailed prompt to strip AI/template slop from code, UI, and copy.
