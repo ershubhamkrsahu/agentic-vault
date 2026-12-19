@@ -1,18 +1,9 @@
 # Polish
 
-## Install Skill (OpenCode, Codex, Claude Code, Antigravity)
+## Install Skill
 
 ```bash
-curl -sSL https://raw.githubusercontent.com/ershubhamkrsahu/agentic-vault/master/polish/SKILL.md -o /tmp/polish-SKILL.md && \
-for dir in \
-  ~/.config/opencode/skills/polish \
-  ~/.codex/skills/polish \
-  ~/.claude/skills/polish \
-  ~/.gemini/config/skills/polish \
-  ~/.agents/skills/polish; do
-  mkdir -p "$dir" && cp /tmp/polish-SKILL.md "$dir/SKILL.md"
-done && \
-rm -f /tmp/polish-SKILL.md
+bash <(curl -sSL https://raw.githubusercontent.com/ershubhamkrsahu/agentic-vault/master/install.sh) polish
 ```
 
 ## Prompt (`prompt.md`)
