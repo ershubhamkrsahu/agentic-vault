@@ -32,3 +32,13 @@ Apply these micro-interactions and motion details where appropriate:
 28. **Checkmark draw.** The circle closes and the tick draws itself.
 29. **Carousel depth.** Side cards shrink and blur, the centre one stays sharp.
 30. **Delete collapse.** The row folds away and the list closes the gap.
+31. **Text before assets.** Show readable text before images or media finish loading.
+32. **Undo, don't confirm.** Let users undo destructive actions instead of blocking with confirmation dialogs.
+33. **Highlight differences only.** Emphasize what changed rather than repeating unchanged context.
+34. **Show password rules.** Display password requirements upfront, not only after a failed submit.
+35. **Mark optional fields.** Label optional inputs clearly instead of cluttering required ones.
+36. **Descriptive button text.** Use action-specific labels (e.g., "Save changes", "Delete project") instead of generic "OK" or "Submit".
+37. **Format hints upfront.** Show expected formats (dates, phone numbers, codes) before the user types.
+38. **Visible keyboard focus.** Never remove focus rings; keep keyboard navigation clear.
+39. **Contrast every state.** Ensure hover, active, disabled, and error states all meet readable contrast.
+40. **Readable mobile tables.** Make tables usable on small screens (stack, scroll cleanly, or prioritize key columns).
