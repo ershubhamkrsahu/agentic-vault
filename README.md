@@ -21,4 +21,5 @@ bash <(curl -sSL https://raw.githubusercontent.com/ershubhamkrsahu/agentic-vault
 
 ## Skills
 
+- **[architecure-diagram-skill](./architecure-diagram-skill/)** — Architecture diagram skill + prompt to inspect a full codebase and generate an accurate system architecture diagram.
 - **[polish](./polish/)** — Website and UI polish skill + 20-point prompt to make vibe-coded sites look intentional and refined.
