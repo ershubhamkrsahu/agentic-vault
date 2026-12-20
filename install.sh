@@ -6,12 +6,17 @@ if [ -z "$SKILL" ]; then
   read -rp "Skill name to install: " SKILL
 fi
 
-RAW_URL="https://raw.githubusercontent.com/ershubhamkrsahu/agentic-vault/master/$SKILL/SKILL.md"
-TMP_FILE="$(mktemp)"
-trap 'rm -f "$TMP_FILE"' EXIT
+TAR_URL="https://codeload.github.com/ershubhamkrsahu/agentic-vault/tar.gz/refs/heads/master"
+TMP_DIR="$(mktemp -d)"
+trap 'rm -rf "$TMP_DIR"' EXIT
 
-if ! curl -fsSL "$RAW_URL" -o "$TMP_FILE"; then
-  echo "Error: Could not fetch $RAW_URL" >&2
+if ! curl -fsSL "$TAR_URL" | tar -xz -C "$TMP_DIR" --strip-components=2 "agentic-vault-master/$SKILL" 2>/dev/null; then
+  echo "Error: Could not fetch skill '$SKILL' from $TAR_URL" >&2
+  exit 1
+fi
+
+if [ ! -f "$TMP_DIR/SKILL.md" ]; then
+  echo "Error: '$SKILL/SKILL.md' not found in repository." >&2
   exit 1
 fi
 
@@ -53,8 +58,9 @@ install_to() {
   IFS=':' read -ra paths <<< "$1"
   for p in "${paths[@]}"; do
     mkdir -p "$p"
-    cp "$TMP_FILE" "$p/SKILL.md"
-    echo "Installed -> $p/SKILL.md"
+    cp -rf "$TMP_DIR"/. "$p/"
+    rm -f "$p/prompt.md" "$p/README.md"
+    echo "Installed -> $p/"
   done
 }
 
