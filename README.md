@@ -23,6 +23,7 @@ bash <(curl -sSL https://raw.githubusercontent.com/ershubhamkrsahu/agentic-vault
 
 - **[architecure-diagram-skill](./architecure-diagram-skill/)** — Architecture diagram skill + prompt to inspect a full codebase and generate an accurate system architecture diagram.
 - **[flawless-ui-ux](./flawless-ui-ux/)** — Product-aware UI/UX skill + prompt to create, redesign, refine, or review web, mobile, and desktop interfaces.
+- **[paper-orchestra](./paper-orchestra/)** — Multi-agent framework for automated AI research paper writing ([google-research/paper-orchestra](https://github.com/google-research/paper-orchestra), Song et al., 2026, `arXiv:2604.05018`).
 - **[polish](./polish/)** — Website and UI polish skill + 20-point prompt to make vibe-coded sites look intentional and refined.
 - **[ui-ux](./ui-ux/)** — UI/UX micro-interactions prompt (toggle squash, hold to confirm, magnetic button, tab pill glide, skeleton handoff, etc.).
 - **[unslop](./unslop/)** — Detailed prompt to strip AI/template slop from code, UI, and copy.
